@@ -1,7 +1,11 @@
-# Writes the entry text to entry.txt for the grader.
+# Writes the pillow's one-line alibi to entry.txt.
+# The pillow pleads its case in one sentence under 160 characters.
 import os
 
-ENTRY = "In my defense, you hit snooze four times and called every one of them 'five more minutes with my best friend.'"
+ENTRY = (
+    "In my defense, you hit snooze four times and called every one of "
+    "them 'five more minutes with my best friend.'"
+)
 
 
 def main():
